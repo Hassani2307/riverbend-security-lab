@@ -1,0 +1,9 @@
+# Never commit credentials or VM images
+*.kdbx
+*.env
+*credentials*
+*password*
+*.ova
+*.vdi
+*.vmdk
+*.iso
