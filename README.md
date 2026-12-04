@@ -6,6 +6,8 @@ The client is **Riverbend Community Center**, a fictional 40 person nonprofit th
 
 > Status: **Phase 1 (foundation) in progress.** Last updated December 4, 2026.
 
+![VirtualBox Manager showing the WAZUH SIEM and DC01 domain controller running on the isolated RiverbendNet network](evidence/10-virtualbox-all-vms.png)
+
 ## What is built so far
 
 | Component | Role | Address | Status |
